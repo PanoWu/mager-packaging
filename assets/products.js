@@ -119,7 +119,7 @@ window.MAGER_PRODUCTS = [
     title: 'Collapsible Custom Color Corrugated Gift & Apparel Box',
     price: '$0.09 – $0.25',
     moq: '3,000 pcs',
-    specs: 'Ships flat to cut EU/US freight costs by up to 60%. Ideal for apparel, books, toys & subscription gifts.',
+    specs: 'Ships flat to cut freight costs by up to 60%. Ideal for apparel, books, toys & subscription gifts.',
     imgHigh: 'https://image.made-in-china.com/202f0j00pPJSeDozrBqi/Collapsible-Colours-Paper-Packing-Gift-Shipping-Box-for-Books-Child-Toy-Box-Custom-Colourful-Delicate-Folding-Corrugated-Apparel-Packaging-Gift-Box.webp',
     imgFallback: 'https://image.made-in-china.com/3f2j00pPJSeDozrBqi/Collapsible-Colours-Paper-Packing-Gift-Shipping-Box-for-Books-Child-Toy-Box-Custom-Colourful-Delicate-Folding-Corrugated-Apparel-Packaging-Gift-Box.jpg'
   },
