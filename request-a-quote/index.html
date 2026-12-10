@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Request a Custom Packaging Quote | Mager Packaging</title>
-  <meta name="description" content="Get a factory-direct wholesale quote for custom paper bags and gift boxes within 12 hours. Free structural dieline design, fast 3–5 day samples, and DDP shipping to US &amp; Europe.">
-  <link rel="canonical" href="https://magerpackaging.com/request-a-quote/">
+  <meta name="description" content="Get a factory-direct wholesale quote for custom paper bags and gift boxes within 12 hours. Free structural dieline design, fast 3–5 day samples, and worldwide shipping including DDP to US &amp; Europe.">
+  <link rel="canonical" href="https://mager-packaging.pages.dev/request-a-quote/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -45,27 +45,31 @@
     <section class="section">
       <div class="container guide-grid">
         <div class="quote-box">
-          <form id="mager-quote-form">
+          <form id="mager-quote-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="bba1e86d-350e-46e1-bf6a-c5777f8a2057">
+            <input type="hidden" name="subject" value="New Custom Packaging RFQ - Mager Packaging">
+            <input type="hidden" name="from_name" value="Mager Packaging Website">
+            <input type="checkbox" name="botcheck" style="display:none;">
             <div class="form-grid">
               <div class="form-group">
                 <label for="rfq-name">Full Name *</label>
-                <input id="rfq-name" type="text" required placeholder="Your name">
+                <input id="rfq-name" name="name" type="text" required placeholder="Your name">
               </div>
               <div class="form-group">
                 <label for="rfq-email">Work Email *</label>
-                <input id="rfq-email" type="email" required placeholder="name@company.com">
+                <input id="rfq-email" name="email" type="email" required placeholder="name@company.com">
               </div>
               <div class="form-group">
                 <label for="rfq-company">Company / Brand Name</label>
-                <input id="rfq-company" type="text" placeholder="Your brand name">
+                <input id="rfq-company" name="company" type="text" placeholder="Your brand name">
               </div>
               <div class="form-group">
-                <label for="rfq-country">Destination Country (for DDP Estimate)</label>
-                <input id="rfq-country" type="text" placeholder="e.g. USA, UK, Germany, France">
+                <label for="rfq-country">Destination Country (for Shipping / DDP Estimate)</label>
+                <input id="rfq-country" name="country" type="text" placeholder="e.g. USA, UK, Germany, Australia">
               </div>
               <div class="form-group">
                 <label for="quote-type">Product Category *</label>
-                <select id="quote-type">
+                <select id="quote-type" name="product_category">
                   <option>Custom Paper Bag</option>
                   <option>Custom Gift Box</option>
                   <option>Matching Paper Bag + Gift Box Set</option>
@@ -74,7 +78,7 @@
               </div>
               <div class="form-group">
                 <label for="rfq-qty">Order Quantity *</label>
-                <select id="rfq-qty">
+                <select id="rfq-qty" name="quantity">
                   <option>2,000 – 3,000 pcs</option>
                   <option>3,000 – 5,000 pcs</option>
                   <option>5,000 – 10,000 pcs</option>
@@ -83,11 +87,11 @@
               </div>
               <div class="form-group">
                 <label for="rfq-size">Dimensions (L × W × H)</label>
-                <input id="rfq-size" type="text" placeholder="e.g. 250 x 100 x 320">
+                <input id="rfq-size" name="dimensions" type="text" placeholder="e.g. 250 x 100 x 320">
               </div>
               <div class="form-group">
                 <label for="rfq-unit">Measurement Unit</label>
-                <select id="rfq-unit">
+                <select id="rfq-unit" name="unit">
                   <option>mm (Millimeters)</option>
                   <option>cm (Centimeters)</option>
                   <option>inch (Inches)</option>
@@ -95,7 +99,7 @@
               </div>
               <div class="form-group full">
                 <label for="quote-details">Logo, Finish &amp; Project Details</label>
-                <textarea id="quote-details" rows="5" placeholder="Mention preferred paper (kraft/art/corrugated), finishes (gold foil, matte lamination, embossing), handle type, and target delivery date..."></textarea>
+                <textarea id="quote-details" name="message" rows="5" placeholder="Mention preferred paper (kraft/art/corrugated), finishes (gold foil, matte lamination, embossing), handle type, and target delivery date..."></textarea>
               </div>
               <div class="form-group full">
                 <button class="btn btn-primary" type="submit" style="width:100%;">Submit Quote Request</button>
@@ -115,8 +119,8 @@
           </ul>
           <div class="info-card" style="margin-top:24px;">
             <h3>Direct Contact</h3>
-            <p><strong>Email:</strong> sales@magerpackaging.com<br>
-               <strong>WhatsApp:</strong> +86-XXX-XXXX-XXXX<br>
+            <p><strong>Email:</strong> <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a><br>
+               <strong>Markets:</strong> Worldwide (Primary Focus: Europe &amp; North America)<br>
                <strong>Factory:</strong> Wenzhou Mager Packaging Co., Ltd., Zhejiang, China</p>
           </div>
         </div>

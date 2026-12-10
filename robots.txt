@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://magerpackaging.com/sitemap.xml
+Sitemap: https://mager-packaging.pages.dev/sitemap.xml

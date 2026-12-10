@@ -84,14 +84,59 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (lower.includes('box') || lower.includes('carton')) typeField.value = 'Custom Gift Box';
     }
 
-    quoteForm.addEventListener('submit', (e) => {
+    quoteForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const notice = quoteForm.querySelector('.form-notice');
-      if (notice) {
-        notice.style.display = 'block';
-        notice.innerHTML = '<strong>Thank you!</strong> Your quote request has been prepared. Connect this form to Formspree, Netlify Forms, or your WordPress/SMTP endpoint to receive inquiries directly in your inbox.';
+      const submitBtn = quoteForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn ? submitBtn.textContent : 'Submit';
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
       }
-      quoteForm.reset();
+      if (notice) {
+        notice.style.display = 'none';
+      }
+
+      try {
+        const formData = new FormData(quoteForm);
+        const payload = Object.fromEntries(formData.entries());
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+
+        if (notice) {
+          notice.style.display = 'block';
+          if (res.ok && data.success) {
+            notice.style.background = '#EAF4EE';
+            notice.style.color = '#1B4D33';
+            notice.innerHTML = '<strong>Thank you!</strong> Your quote request has been sent. Our export team will reply to your email within 12 hours.';
+            quoteForm.reset();
+          } else {
+            notice.style.background = '#FDF2F2';
+            notice.style.color = '#9B1C1C';
+            notice.innerHTML = '<strong>Submission failed.</strong> Please try again or email us directly at <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a>.';
+          }
+        }
+      } catch (err) {
+        if (notice) {
+          notice.style.display = 'block';
+          notice.style.background = '#FDF2F2';
+          notice.style.color = '#9B1C1C';
+          notice.innerHTML = '<strong>Network error.</strong> Please email us directly at <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a>.';
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      }
     });
   }
 });
