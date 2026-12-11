@@ -1,4 +1,4 @@
-// Mager Packaging Storefront Interactions & Dynamic 7-Category Catalog
+// Mager Packaging — XMBMX-Style Modular Storefront Interactions
 document.addEventListener('DOMContentLoaded', () => {
   // Mobile nav toggle
   const toggle = document.querySelector('.nav-toggle');
@@ -18,90 +18,143 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Helper: render a Sencai-style product card
-  const buildCard = (p, imgBase, quotePath) => `
-    <article class="p-card">
-      <div class="p-thumb">
-        <span class="p-cert-strip">ISO · FSC · SGS</span>
-        <span class="p-sku">${p.id}</span>
-        <img src="${imgBase}${p.img}" alt="${p.title} - Wenzhou Mager Packaging" loading="lazy">
-      </div>
-      <div class="p-body">
-        <h3 class="p-title" title="${p.title}">${p.title}</h3>
-        <div class="p-price-row">
-          <span class="p-price">${p.price}</span>
-          <span class="p-moq">MOQ ${p.moq}</span>
-        </div>
-        <div class="p-cta-row">
-          <a class="p-view-more" href="${quotePath}?model=${encodeURIComponent(p.id)}&product=${encodeURIComponent(p.title)}">VIEW MORE</a>
-          <a class="p-quote-icon" title="Request Quote" href="${quotePath}?model=${encodeURIComponent(p.id)}&product=${encodeURIComponent(p.title)}">→</a>
-        </div>
-      </div>
-    </article>
-  `;
+  // PART 1: XMBMX-Style Full-Bleed Auto-Rotating Hero Carousel (Bottom Circular Dots)
+  const carousel = document.getElementById('mager-hero-carousel');
+  if (carousel) {
+    const track = carousel.querySelector('.carousel-track');
+    const dots = Array.from(carousel.querySelectorAll('.carousel-dot'));
+    const total = dots.length;
+    let current = 0;
+    let timer = null;
 
-  // 1. Render New Arrivals / Featured strip on Homepage
-  const featuredEl = document.getElementById('featured-arrivals-grid');
-  if (featuredEl && window.MAGER_PRODUCTS) {
-    const imgBase = featuredEl.dataset.imgBase || 'assets/images/';
-    const quotePath = featuredEl.dataset.quotePath || 'request-a-quote/index.html';
-    const picks = ['MG-KB01', 'MG-GB01', 'MG-CB01', 'MG-WB01'];
-    const items = picks.map(id => window.MAGER_PRODUCTS.find(p => p.id === id)).filter(Boolean);
-    featuredEl.innerHTML = items.map(p => buildCard(p, imgBase, quotePath)).join('');
+    const goTo = (idx) => {
+      current = (idx + total) % total;
+      if (track) track.style.transform = `translateX(-${current * 100}%)`;
+      dots.forEach((d, i) => d.classList.toggle('active', i === current));
+    };
+
+    const startAuto = () => {
+      stopAuto();
+      timer = setInterval(() => goTo(current + 1), 4500);
+    };
+
+    const stopAuto = () => {
+      if (timer) clearInterval(timer);
+      timer = null;
+    };
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        goTo(i);
+        startAuto();
+      });
+    });
+
+    carousel.addEventListener('mouseenter', stopAuto);
+    carousel.addEventListener('mouseleave', startAuto);
+
+    goTo(0);
+    startAuto();
   }
 
-  // 2. Render all 7 Sencai-style Category Showcase + Product Grid blocks on Homepage
-  const sectionsRoot = document.getElementById('home-category-sections');
-  if (sectionsRoot && window.MAGER_CATEGORIES && window.MAGER_PRODUCTS) {
-    const imgBase = sectionsRoot.dataset.imgBase || 'assets/images/';
-    const quotePath = sectionsRoot.dataset.quotePath || 'request-a-quote/index.html';
-    const productsUrl = sectionsRoot.dataset.productsUrl || 'products/index.html';
+  // Helper: XMBMX Hairline Table-Style Product Card
+  const buildXCard = (p, imgBase, quotePath) => `
+    <a class="x-card" href="${quotePath}?model=${encodeURIComponent(p.id)}&product=${encodeURIComponent(p.title)}">
+      <div class="x-thumb">
+        <img src="${imgBase}${p.img}" alt="${p.title} - Wenzhou Mager Packaging" loading="lazy">
+        <span class="x-sku-tag">${p.id}</span>
+      </div>
+      <div class="x-badges">
+        <span class="x-fsc">FSC Certified</span>
+        <span class="x-cert">ISO · SGS</span>
+      </div>
+      <h4 class="x-title" title="${p.title}">${p.title}</h4>
+      <div class="x-price">${p.price}</div>
+      <div class="x-moq">Min. Order ${p.moq}</div>
+    </a>
+  `;
 
-    // Order: Kraft Paper Bags (Main) & Luxury Gift Boxes first, then all remaining 5 categories
-    const orderedSlugs = [
-      'kraft-paper-bags',
-      'gift-boxes',
-      'cosmetic-boxes',
-      'paper-boxes',
-      'food-boxes',
-      'white-card-paper-bags',
-      'shopping-bags'
-    ];
+  // Category display order (Kraft Paper Bags & Luxury Gift Boxes first, then all 5 other categories)
+  const orderedSlugs = [
+    'kraft-paper-bags',
+    'gift-boxes',
+    'cosmetic-boxes',
+    'paper-boxes',
+    'food-boxes',
+    'white-card-paper-bags',
+    'shopping-bags'
+  ];
+
+  // PART 2: SELECT CATALOGUE (All 7 Categories -> View More jumps straight to products/index.html?category=...)
+  const selectCatGrid = document.getElementById('select-catalogue-grid');
+  if (selectCatGrid && window.MAGER_CATEGORIES) {
+    const imgBase = selectCatGrid.dataset.imgBase || 'assets/images/';
+    const productsUrl = selectCatGrid.dataset.productsUrl || 'products/index.html';
     const orderedCats = orderedSlugs
       .map(slug => window.MAGER_CATEGORIES.find(c => c.slug === slug))
       .filter(Boolean);
 
-    sectionsRoot.innerHTML = orderedCats.map(cat => {
+    selectCatGrid.innerHTML = orderedCats.map(cat => `
+      <a class="cat-select-card" href="${productsUrl}?category=${cat.slug}">
+        <div class="cat-select-img">
+          <img src="${imgBase}${cat.cover}" alt="${cat.name}" loading="lazy">
+        </div>
+        <span class="cat-select-badge">${cat.badge} · ${cat.count} Styles</span>
+        <h3>${cat.name}</h3>
+        <span class="btn btn-orange btn-sm">View More <span class="btn-arrow-circle">→</span></span>
+      </a>
+    `).join('');
+  }
+
+  // PART 2B: All 7 Category Showcase Blocks (Alternating Dark/Orange Split Banner + Hairline 4-Col Product Grid)
+  const catShowcaseRoot = document.getElementById('all-categories-showcase');
+  if (catShowcaseRoot && window.MAGER_CATEGORIES && window.MAGER_PRODUCTS) {
+    const imgBase = catShowcaseRoot.dataset.imgBase || 'assets/images/';
+    const quotePath = catShowcaseRoot.dataset.quotePath || 'request-a-quote/index.html';
+    const productsUrl = catShowcaseRoot.dataset.productsUrl || 'products/index.html';
+
+    const orderedCats = orderedSlugs
+      .map(slug => window.MAGER_CATEGORIES.find(c => c.slug === slug))
+      .filter(Boolean);
+
+    catShowcaseRoot.innerHTML = orderedCats.map((cat, idx) => {
       const catProducts = window.MAGER_PRODUCTS.filter(p => p.category === cat.slug);
-      const bannerImgs = catProducts.slice(0, 3);
-      const previewItems = catProducts.slice(0, 4);
+      const bannerImgs = catProducts.slice(0, 2);
+      const gridItems = catProducts.slice(0, 8);
+      const theme = idx % 2 === 0 ? 'theme-dark' : 'theme-orange';
+      const btnClass = idx % 2 === 0 ? 'btn-orange' : 'btn-dark';
+
       return `
-        <section class="cat-section" id="cat-${cat.slug}">
-          <div class="container">
-            <div class="cat-banner">
-              <div class="cat-banner-bg">
-                ${bannerImgs.map(p => `<img src="${imgBase}${p.img}" alt="${cat.name}" loading="lazy">`).join('')}
-              </div>
-              <div class="cat-banner-overlay">
-                <div class="glass-card">
-                  <span class="glass-eyebrow">${cat.badge} · ${cat.count} Styles</span>
-                  <h2>${cat.name}</h2>
-                  <div class="accent-bar"></div>
-                  <p>${cat.tagline}</p>
-                  <a class="btn btn-crimson btn-sm" href="${productsUrl}?category=${cat.slug}">VIEW ALL ${cat.count} STYLES →</a>
-                </div>
+        <div class="cat-block" id="cat-${cat.slug}">
+          <div class="split-banner ${theme}">
+            <div class="split-copy">
+              <span class="split-eyebrow">${cat.badge} · ${cat.count} Styles Available</span>
+              <h3>${cat.name}</h3>
+              <p>${cat.tagline}</p>
+              <div>
+                <a class="btn ${btnClass} btn-sm" href="${productsUrl}?category=${cat.slug}">
+                  CLICK VIEW ALL (${cat.count}) <span class="btn-arrow-circle">→</span>
+                </a>
               </div>
             </div>
-            <div class="product-grid-4">
-              ${previewItems.map(p => buildCard(p, imgBase, quotePath)).join('')}
+            <div class="split-media">
+              ${bannerImgs.map(p => `<img src="${imgBase}${p.img}" alt="${p.title}" loading="lazy">`).join('')}
             </div>
           </div>
-        </section>
+          <div class="x-product-grid">
+            ${gridItems.map(p => buildXCard(p, imgBase, quotePath)).join('')}
+          </div>
+          <div class="cat-block-foot">
+            <a class="btn btn-outline-dark btn-sm" href="${productsUrl}?category=${cat.slug}">
+              View All ${cat.count} ${cat.shortName} →
+            </a>
+          </div>
+        </div>
       `;
     }).join('');
   }
 
-  // 3. Full Interactive 7-Category Catalog Page (products/index.html)
+  // Full Interactive 7-Category Catalog Page (products/index.html & legacy category pages)
   const catalogGrid = document.getElementById('full-catalog-grid');
   if (catalogGrid && window.MAGER_CATEGORIES && window.MAGER_PRODUCTS) {
     const imgBase = catalogGrid.dataset.imgBase || '../assets/images/';
@@ -120,13 +173,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const renderSidebar = () => {
       if (!sideList) return;
+      const orderedCats = orderedSlugs
+        .map(slug => window.MAGER_CATEGORIES.find(c => c.slug === slug))
+        .filter(Boolean);
+
       const allBtn = `
         <li>
           <button class="side-cat-btn ${activeCat === 'all' ? 'active' : ''}" data-cat="all">
             All Products <span>${window.MAGER_PRODUCTS.length}</span>
           </button>
         </li>`;
-      const catBtns = window.MAGER_CATEGORIES.map(c => `
+      const catBtns = orderedCats.map(c => `
         <li>
           <button class="side-cat-btn ${activeCat === c.slug ? 'active' : ''}" data-cat="${c.slug}">
             ${c.name} <span>${c.count}</span>
@@ -145,7 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (descEl) descEl.textContent = catObj.tagline;
       } else {
         if (titleEl) titleEl.textContent = searchQuery ? `Search Results for "${searchQuery}"` : 'All Packaging Products';
-        if (descEl) descEl.textContent = 'Browse all 7 custom packaging categories from Wenzhou MAGER Packaging Co., Ltd. — Luxury Gift Boxes, Paper Boxes, Cosmetic & Food Outer Boxes, Kraft & Art Paper Bags.';
+        if (descEl) descEl.textContent = 'Browse all 7 custom packaging categories from Wenzhou MAGER Packaging Co., Ltd.';
       }
 
       if (searchQuery) {
@@ -159,8 +216,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (countEl) countEl.textContent = `Showing ${items.length} products`;
 
       catalogGrid.innerHTML = items.length
-        ? items.map(p => buildCard(p, imgBase, quotePath)).join('')
-        : `<div style="grid-column:1/-1;padding:40px;text-align:center;background:#fff;border-radius:12px;border:1px solid var(--border);">No matching products found. <a href="index.html" style="color:var(--crimson);font-weight:700;">View all products →</a></div>`;
+        ? items.map(p => buildXCard(p, imgBase, quotePath)).join('')
+        : `<div style="grid-column:1/-1;padding:40px;text-align:center;background:#fff;">No matching products found. <a href="index.html" style="color:var(--orange);font-weight:700;">View all products →</a></div>`;
     };
 
     renderSidebar();
@@ -182,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 4. Web3Forms Inquiry Submission (sends to wuliankun@gmail.com)
+  // Web3Forms Inquiry Submission (sends to wuliankun@gmail.com)
   const quoteForm = document.getElementById('mager-quote-form');
   if (quoteForm) {
     const params = new URLSearchParams(window.location.search);
