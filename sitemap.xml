@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://mager-packaging.15067157443.workers.dev/products/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://mager-packaging.15067157443.workers.dev/custom-paper-bags/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -23,7 +28,7 @@
   <url>
     <loc>https://mager-packaging.15067157443.workers.dev/about-us/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mager-packaging.15067157443.workers.dev/request-a-quote/</loc>

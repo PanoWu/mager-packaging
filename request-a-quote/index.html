@@ -3,48 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Request a Custom Packaging Quote | Mager Packaging</title>
-  <meta name="description" content="Get a factory-direct wholesale quote for custom paper bags and gift boxes within 12 hours. Free structural dieline design, fast 3–5 day samples, and DDP shipping.">
+  <title>Request a Quote | Wenzhou MAGER Packaging Co., Ltd.</title>
+  <meta name="description" content="Request a factory-direct wholesale quote for custom luxury gift boxes, cosmetic &amp; food outer boxes, and kraft/white card paper bags. Reply within 12 hours.">
   <link rel="canonical" href="https://mager-packaging.15067157443.workers.dev/request-a-quote/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="../index.html">
-        <span class="brand-mark">M</span>
-        <span class="brand-text">
-          <span class="brand-name">MAGER</span>
-          <span class="brand-sub">Packaging Manufacturer</span>
-        </span>
+  <div class="supplier-strip">
+    <div class="container supplier-strip-inner">
+      <a class="supplier-brand" href="../index.html">
+        <img class="supplier-logo" src="../assets/images/mager-logo.png" alt="Mager Packaging Official Logo">
+        <div class="supplier-title-wrap">
+          <div class="supplier-name">Wenzhou MAGER Packaging Co., Ltd. <span class="verified-pill">Direct Factory · Est. 1997</span></div>
+          <div class="supplier-creds"><span>Longgang, Wenzhou, China</span><span>·</span><span>Heidelberg Full-Series Printing</span><span>·</span><span>ISO 9001 · FSC · SGS</span></div>
+        </div>
       </a>
+      <div class="supplier-actions">
+        <a class="btn btn-outline-dark btn-sm" href="mailto:wuliankun@gmail.com">Email Sales</a>
+        <a class="btn btn-crimson btn-sm" href="../products/index.html">Browse Catalog</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="store-nav">
+    <div class="container store-nav-inner">
       <button class="nav-toggle" aria-label="Toggle Menu">☰</button>
-      <ul class="nav-links">
+      <ul class="nav-menu">
         <li><a href="../index.html">Home</a></li>
-        <li><a href="../custom-paper-bags/index.html">Paper Bags</a></li>
-        <li><a href="../custom-gift-boxes/index.html">Gift Boxes</a></li>
-        <li><a href="../customization/index.html">Custom Options</a></li>
-        <li><a href="../about-us/index.html">About Us</a></li>
-        <li><a class="btn btn-primary btn-sm" href="index.html">Get a Free Quote</a></li>
+        <li><a href="../products/index.html">Products</a></li>
+        <li><a href="../products/index.html?category=gift-boxes">Gift Boxes</a></li>
+        <li><a href="../products/index.html?category=kraft-paper-bags">Kraft Paper Bags</a></li>
+        <li><a href="../customization/index.html">Custom Craft</a></li>
+        <li><a href="../about-us/index.html">Company Profile</a></li>
+        <li><a class="active" href="index.html">Contact Us</a></li>
       </ul>
+      <form class="store-search" data-products-url="../products/index.html">
+        <input type="search" placeholder="Search boxes, paper bags..." aria-label="Search products">
+        <button type="submit">Search</button>
+      </form>
     </div>
   </header>
 
-  <section class="page-banner">
+  <section class="sub-banner">
     <div class="container">
       <div class="breadcrumb"><a href="../index.html">Home</a> / Request a Quote</div>
-      <h1>Request Your Custom Packaging Quote</h1>
-      <p>Share your dimensions, quantity, and destination country. Our export specialists will reply within 12 hours with exact unit pricing and DDP shipping options.</p>
+      <h1>Request a Custom Packaging Quote</h1>
+      <p>Send your dimensions, category, and estimated quantity. Our export team will reply within 12 hours with factory-direct pricing and free dieline support.</p>
     </div>
   </section>
 
   <main>
-    <section class="section">
-      <div class="container guide-grid">
-        <div class="quote-box">
+    <section class="quote-section">
+      <div class="container quote-grid">
+        <div class="quote-card">
           <form id="mager-quote-form" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="bba1e86d-350e-46e1-bf6a-c5777f8a2057">
             <input type="hidden" name="subject" value="New Custom Packaging RFQ - Mager Packaging">
@@ -64,23 +78,26 @@
                 <input id="rfq-company" name="company" type="text" placeholder="Your brand name">
               </div>
               <div class="form-group">
-                <label for="rfq-country">Destination Country (for Shipping / DDP Estimate)</label>
-                <input id="rfq-country" name="country" type="text" placeholder="e.g. USA, UK, Germany, Australia">
+                <label for="rfq-country">Destination Country / Port</label>
+                <input id="rfq-country" name="country" type="text" placeholder="For FOB / DDP freight estimate">
               </div>
               <div class="form-group">
                 <label for="quote-type">Product Category *</label>
                 <select id="quote-type" name="product_category">
-                  <option>Custom Paper Bag</option>
-                  <option>Custom Gift Box</option>
-                  <option>Matching Paper Bag + Gift Box Set</option>
-                  <option>Cosmetic / Skincare Packaging</option>
+                  <option>Kraft Paper Bags</option>
+                  <option>Luxury Gift Boxes</option>
+                  <option>Cosmetic &amp; Daily Packaging Boxes</option>
+                  <option>Paper Packaging Boxes</option>
+                  <option>Food Outer Packaging Boxes</option>
+                  <option>White Card / Shopping Paper Bags</option>
+                  <option>Matching Box + Paper Bag Set</option>
                 </select>
               </div>
               <div class="form-group">
                 <label for="rfq-qty">Order Quantity *</label>
                 <select id="rfq-qty" name="quantity">
-                  <option>2,000 – 3,000 pcs</option>
-                  <option>3,000 – 5,000 pcs</option>
+                  <option>1,000 – 2,000 pcs</option>
+                  <option>2,000 – 5,000 pcs</option>
                   <option>5,000 – 10,000 pcs</option>
                   <option>10,000 – 50,000+ pcs</option>
                 </select>
@@ -99,28 +116,33 @@
               </div>
               <div class="form-group full">
                 <label for="quote-details">Logo, Finish &amp; Project Details</label>
-                <textarea id="quote-details" name="message" rows="5" placeholder="Mention preferred paper (kraft/art/corrugated), finishes (gold foil, matte lamination, embossing), handle type, and target delivery date..."></textarea>
+                <textarea id="quote-details" name="message" rows="5" placeholder="Mention preferred paper (kraft/ivory/rigid board/corrugated), finishes (gold foil, matte lamination, UV, embossing), handle type, or model number..."></textarea>
               </div>
               <div class="form-group full">
-                <button class="btn btn-primary" type="submit" style="width:100%;">Submit Quote Request</button>
+                <button class="btn btn-crimson" type="submit" style="width:100%;">SUBMIT QUOTE REQUEST</button>
               </div>
             </div>
             <div class="form-notice"></div>
           </form>
         </div>
 
-        <div class="prose">
-          <span class="eyebrow">Fast Export Support</span>
-          <h2>What Happens After You Submit?</h2>
-          <ul>
-            <li><strong>Within 12 Hours:</strong> Dedicated packaging specialist sends tiered wholesale pricing (FOB &amp; DDP options).</li>
-            <li><strong>Free Dieline Template:</strong> We send an AI/PDF dieline so your designer can place artwork effortlessly.</li>
-            <li><strong>3–5 Day Physical Sample:</strong> Verify paper weight, Pantone colors, and foil finish before bulk production.</li>
+        <div>
+          <span class="glass-eyebrow">Fast Export Support</span>
+          <h2 class="band-title" style="margin-top:8px;">WHAT HAPPENS NEXT?</h2>
+          <div class="accent-bar" style="margin-bottom:20px;"></div>
+          <ul style="color:var(--charcoal);font-size:0.94rem;padding-left:18px;display:grid;gap:12px;">
+            <li><strong>Within 12 Hours:</strong> Receive exact tiered factory pricing with EXW, FOB, or DDP door-to-door shipping options.</li>
+            <li><strong>Free Structural Dieline:</strong> Our in-house design team provides print-ready AI/PDF dielines for your artwork.</li>
+            <li><strong>3–5 Day Physical Sample:</strong> Confirm paper GSM, Heidelberg print colors, and foil/emboss finishes before mass production.</li>
           </ul>
-          <div class="info-card" style="margin-top:24px;">
-            <h3>Direct Contact</h3>
-            <p><strong>Email:</strong> <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a><br>
-               <strong>Factory:</strong> Wenzhou Mager Packaging Co., Ltd., Zhejiang, China</p>
+          <div class="quote-card" style="margin-top:24px;padding:22px;">
+            <img src="../assets/images/mager-logo.png" alt="Mager Packaging" style="height:48px;margin-bottom:12px;">
+            <p style="margin:0;font-size:0.9rem;color:var(--charcoal);">
+              <strong>Wenzhou MAGER Packaging Co., Ltd.</strong><br>
+              <strong>Email:</strong> <a href="mailto:wuliankun@gmail.com" style="color:var(--crimson);text-decoration:underline;">wuliankun@gmail.com</a><br>
+              <strong>Address:</strong> Longgang, Wenzhou, Zhejiang, China<br>
+              <strong>Certifications:</strong> ISO 9001 · FSC · SGS
+            </p>
           </div>
         </div>
       </div>
@@ -130,8 +152,8 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="padding-top:0;">
-        <span>© 2026 Wenzhou Mager Packaging Co., Ltd.</span>
-        <span><a href="../index.html">Home</a> · <a href="../custom-paper-bags/index.html">Paper Bags</a> · <a href="../custom-gift-boxes/index.html">Gift Boxes</a></span>
+        <span>© 2026 Wenzhou MAGER Packaging Co., Ltd. · Est. 1997</span>
+        <span><a href="../index.html">Home</a> · <a href="../products/index.html">All 7 Categories</a> · <a href="../about-us/index.html">Company Profile</a></span>
       </div>
     </div>
   </footer>
