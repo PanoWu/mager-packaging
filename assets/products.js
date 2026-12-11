@@ -10,8 +10,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.08 – $0.18',
     moq: '5,000 pcs',
     specs: 'Heavyweight kraft/art paper, custom CMYK/Pantone logo, ribbon bow closure, ideal for retail & gifting.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00DPdsiVcBlvkg/Factory-Wholesale-Custom-Luxury-Kraft-Paper-Bag-with-Ribbon-Hot-Sale-Gift-Shopping-Bag-New-Design-Present-Packaging-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00DPdsiVcBlvkg/Factory-Wholesale-Custom-Luxury-Kraft-Paper-Bag-with-Ribbon-Hot-Sale-Gift-Shopping-Bag-New-Design-Present-Packaging-Custom-Bag.jpg'
+    img: 'PB2808.webp'
   },
   {
     id: 'CPB1905-A',
@@ -22,8 +21,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.07 – $0.20',
     moq: '3,000 pcs',
     specs: 'Custom size & full-color printing, reusable laminated art paper, reinforced turnover top and bottom board.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00lHJKCyVFceqc/Custom-Size-Color-Printed-Luxury-Shopping-Gift-Packaging-Bags-Reusable-Paper-Bag-with-Your-Own-Logo-with-Handles-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00lHJKCyVFceqc/Custom-Size-Color-Printed-Luxury-Shopping-Gift-Packaging-Bags-Reusable-Paper-Bag-with-Your-Own-Logo-with-Handles-Custom-Bag.jpg'
+    img: 'CPB1905-A.webp'
   },
   {
     id: 'PB2501',
@@ -34,8 +32,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.085 – $0.18',
     moq: '5,000 pcs',
     specs: 'Recyclable coated paperboard, soft cotton rope handles, custom Pantone colors for jewelry & fashion boutiques.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00JLmSBagCQvbZ/Custom-Yellow-Paper-Shopping-Bags-Black-Cotton-Rope-Handles-Recyclable-Paperboard-Jewelry-Boutique-Retail-Packaging-Gift-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00JLmSBagCQvbZ/Custom-Yellow-Paper-Shopping-Bags-Black-Cotton-Rope-Handles-Recyclable-Paperboard-Jewelry-Boutique-Retail-Packaging-Gift-Custom-Bag.jpg'
+    img: 'PB2501.webp'
   },
   {
     id: 'KPB1805',
@@ -46,8 +43,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.068 – $0.12',
     moq: '5,000 pcs',
     specs: '100% recyclable kraft paper with metallic foil hot stamping and durable twisted paper handles.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00yHRZSjnlGKki/Custom-Logo-Luxury-Kraft-Paper-Bags-with-Twisted-Handles-Hot-Stamping-Shopping-Gift-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00yHRZSjnlGKki/Custom-Logo-Luxury-Kraft-Paper-Bags-with-Twisted-Handles-Hot-Stamping-Shopping-Gift-Custom-Bag.jpg'
+    img: 'KPB1805.webp'
   },
   {
     id: 'CPB1905-B',
@@ -58,8 +54,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.09 – $0.20',
     moq: '5,000 pcs',
     specs: 'Unbleached natural brown kraft, flat or twisted paper handles, high load-bearing gusset for apparel brands.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00OPYsyJUaEKbR/Boutique-Clothing-Store-Shopping-Paper-Bag-Custom-Printed-Brown-Kraft-Gift-Carrier-Bag-with-Flat-Paper-Twisted-Handles-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00OPYsyJUaEKbR/Boutique-Clothing-Store-Shopping-Paper-Bag-Custom-Printed-Brown-Kraft-Gift-Carrier-Bag-with-Flat-Paper-Twisted-Handles-Custom-Bag.jpg'
+    img: 'CPB1905-B.webp'
   },
   {
     id: 'CPB2601',
@@ -70,8 +65,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.05 – $0.09',
     moq: '5,000 pcs',
     specs: 'Cost-effective thick kraft paper, custom seasonal & Christmas OEM printing, flat-fold shipping.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00MHvKRSdmPBoV/Gift-Bag-Custom-Brown-and-White-Printed-Design-Thick-Kraft-Paper-with-a-Flat-Top-Handle-for-Christmas-Packing-OEM-Order-Factory-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00MHvKRSdmPBoV/Gift-Bag-Custom-Brown-and-White-Printed-Design-Thick-Kraft-Paper-with-a-Flat-Top-Handle-for-Christmas-Packing-OEM-Order-Factory-Custom-Bag.jpg'
+    img: 'CPB2601.webp'
   },
   {
     id: 'PB2602',
@@ -82,8 +76,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.08 – $0.15',
     moq: '5,000 pcs',
     specs: 'Smooth coated art paper for vibrant brand graphics, ideal for trade shows, supermarkets & retail promotions.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00yDYSOLlFQZbv/Personalized-Eco-Friendly-Handheld-Paper-Bags-for-Business-Promotion-Packaging-Supermarket-Custom-Logo-Design-Art-Paper-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00yDYSOLlFQZbv/Personalized-Eco-Friendly-Handheld-Paper-Bags-for-Business-Promotion-Packaging-Supermarket-Custom-Logo-Design-Art-Paper-Custom-Bag.jpg'
+    img: 'PB2602.webp'
   },
   {
     id: 'PB3001',
@@ -94,8 +87,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.065 – $0.15',
     moq: '3,000 pcs',
     specs: 'Food-safe & apparel-ready recyclable kraft paperboard with sturdy twisted handles.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00dDhsSTeIrBbz/Custom-Logo-Kraft-Paperboard-Packing-Shopping-Bag-for-Clothing-Food-Shops-Christmas-Twisted-Handle-Paper-Bags-Eco-Friendly-Custom-Gift-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00dDhsSTeIrBbz/Custom-Logo-Kraft-Paperboard-Packing-Shopping-Bag-for-Clothing-Food-Shops-Christmas-Twisted-Handle-Paper-Bags-Eco-Friendly-Custom-Gift-Bag.jpg'
+    img: 'PB3001.webp'
   },
   {
     id: 'PB2505',
@@ -106,8 +98,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.068 – $0.15',
     moq: '3,000 pcs',
     specs: 'High-volume retail carrier bags with custom 1–4 color flexo/offset printing and strong glued base.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00uDBKSfwhrecr/Custom-Printed-Kraft-Paper-Shopping-Bags-Twisted-Handle-Paper-Carrier-Bags-for-Supermarket-Grocery-Promotion-Custom-Bag.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00uDBKSfwhrecr/Custom-Printed-Kraft-Paper-Shopping-Bags-Twisted-Handle-Paper-Carrier-Bags-for-Supermarket-Grocery-Promotion-Custom-Bag.jpg'
+    img: 'PB2505.webp'
   },
 
   // ================= GIFT BOXES =================
@@ -120,8 +111,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.09 – $0.25',
     moq: '3,000 pcs',
     specs: 'Ships flat to cut freight costs by up to 60%. Ideal for apparel, books, toys & subscription gifts.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00pPJSeDozrBqi/Collapsible-Colours-Paper-Packing-Gift-Shipping-Box-for-Books-Child-Toy-Box-Custom-Colourful-Delicate-Folding-Corrugated-Apparel-Packaging-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00pPJSeDozrBqi/Collapsible-Colours-Paper-Packing-Gift-Shipping-Box-for-Books-Child-Toy-Box-Custom-Colourful-Delicate-Folding-Corrugated-Apparel-Packaging-Gift-Box.jpg'
+    img: 'GB1606.webp'
   },
   {
     id: 'GB2505',
@@ -132,8 +122,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.45 – $0.80',
     moq: '2,000 pcs',
     specs: 'Crush-resistant E-flute corrugated mailer box with optional matching custom tissue paper & inside print.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00DLPZIwHGrCqd/Mailer-Box-Shipping-Box-Clothing-Packaging-Tissue-Paper-Custom-Logo-Custom-Size-Paper-Packaging-Box-Wholesale-Soap-Skincare-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00DLPZIwHGrCqd/Mailer-Box-Shipping-Box-Clothing-Packaging-Tissue-Paper-Custom-Logo-Custom-Size-Paper-Packaging-Box-Wholesale-Soap-Skincare-Gift-Box.jpg'
+    img: 'GB2505.webp'
   },
   {
     id: 'GB2601',
@@ -144,8 +133,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.49 – $0.85',
     moq: '2,000 pcs',
     specs: 'Inside & outside full-color CMYK printing for memorable unboxing. Recyclable FSC corrugated board.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00KPHSoLDanBkv/Wholesale-Custom-Logo-Corrugated-Cardboard-Box-Eco-Friendly-Double-Sided-Color-Printed-Tuck-in-Mailer-Shipping-Box-for-Cosmetic-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00KPHSoLDanBkv/Wholesale-Custom-Logo-Corrugated-Cardboard-Box-Eco-Friendly-Double-Sided-Color-Printed-Tuck-in-Mailer-Shipping-Box-for-Cosmetic-Gift-Box.jpg'
+    img: 'GB2601.webp'
   },
   {
     id: 'CPB1212',
@@ -156,8 +144,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.078 – $0.18',
     moq: '3,000 pcs',
     specs: 'Premium ivory/specialty board with gold hot stamping and tactile embossing for beauty & fragrance brands.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00eDKjIaErhCob/Custom-Print-Luxury-Biodegradable-Cosmetic-Packaging-Box-Perfume-and-Skin-Care-Set-Gift-Box-with-Gold-Stamping-and-Embossing-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00eDKjIaErhCob/Custom-Print-Luxury-Biodegradable-Cosmetic-Packaging-Box-Perfume-and-Skin-Care-Set-Gift-Box-with-Gold-Stamping-and-Embossing-Gift-Box.jpg'
+    img: 'CPB1212.webp'
   },
   {
     id: 'CPB1208',
@@ -168,8 +155,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.058 – $0.12',
     moq: '5,000 pcs',
     specs: '350gsm ivory board, soft-touch matte lamination, spot UV & metallic foil stamping for retail shelves.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00ZLmsOGlWpeqy/Custom-Printed-UV-Matte-Luxury-Folding-Paper-Box-for-Cosmetics-Gold-Foil-Ivory-Board-Skincare-Beauty-Retail-Packaging-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00ZLmsOGlWpeqy/Custom-Printed-UV-Matte-Luxury-Folding-Paper-Box-for-Cosmetics-Gold-Foil-Ivory-Board-Skincare-Beauty-Retail-Packaging-Gift-Box.jpg'
+    img: 'CPB1208.webp'
   },
   {
     id: 'CPB1210',
@@ -180,8 +166,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.085 – $0.18',
     moq: '5,000 pcs',
     specs: 'Clean straight tuck-end carton with custom dieline engineering for wellness, cosmetics & retail goods.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00UDmjIHSKMvkc/Paperboard-Folding-Carton-Straight-Tuck-End-Custom-Printed-Boxes-Cardboard-Packaging-Manufacturer-Wholesale-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00UDmjIHSKMvkc/Paperboard-Folding-Carton-Straight-Tuck-End-Custom-Printed-Boxes-Cardboard-Packaging-Manufacturer-Wholesale-Gift-Box.jpg'
+    img: 'CPB1210.webp'
   },
   {
     id: 'PB2501-BOX',
@@ -192,8 +177,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.39 – $0.75',
     moq: '2,000 pcs',
     specs: 'Self-locking airplane mailer box in natural kraft or custom color, engineered for Shopify & Amazon D2C brands.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00KPEsihZgfCce/Customized-Logo-Tiny-Shipping-Luxury-Clothes-Postal-Mailing-Cardboard-Kraft-Mailed-Ecommerce-Postal-Packaging-Gift-Airplane-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00KPEsihZgfCce/Customized-Logo-Tiny-Shipping-Luxury-Clothes-Postal-Mailing-Cardboard-Kraft-Mailed-Ecommerce-Postal-Packaging-Gift-Airplane-Box.jpg'
+    img: 'PB2501-BOX.webp'
   },
   {
     id: 'PB2201',
@@ -204,8 +188,7 @@ window.MAGER_PRODUCTS = [
     price: '$0.32 – $0.60',
     moq: '2,000 pcs',
     specs: 'Reinforced corrugated wall with custom exterior branding, ideal for heavier retail gifts & wholesale shipments.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00VPIShDHJlBbj/Custom-Corrugated-Cheap-Strong-High-End-Carton-Box-Paper-Packaging-Box-Carton-Personalizadas-Shipping-Carton-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00VPIShDHJlBbj/Custom-Corrugated-Cheap-Strong-High-End-Carton-Box-Paper-Packaging-Box-Carton-Personalizadas-Shipping-Carton-Gift-Box.jpg'
+    img: 'PB2201.webp'
   },
   {
     id: 'PB2005',
@@ -216,7 +199,6 @@ window.MAGER_PRODUCTS = [
     price: '$0.055 – $0.13',
     moq: '5,000 pcs',
     specs: 'Full-color offset printing with matte lamination and debossed/embossed logo for eye creams & serums.',
-    imgHigh: 'https://image.made-in-china.com/202f0j00HPwSnasklDqi/Custom-Full-Color-Square-Small-Skin-Care-Products-Foldable-Art-Paper-Carton-Tuck-Box-Matt-Lamination-Embossing-Eye-Cream-Gift-Box.webp',
-    imgFallback: 'https://image.made-in-china.com/3f2j00HPwSnasklDqi/Custom-Full-Color-Square-Small-Skin-Care-Products-Foldable-Art-Paper-Carton-Tuck-Box-Matt-Lamination-Embossing-Eye-Cream-Gift-Box.jpg'
+    img: 'PB2005.webp'
   }
 ];

@@ -14,7 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
   grids.forEach(grid => {
     const category = grid.dataset.category || 'all';
     const limit = parseInt(grid.dataset.limit || '0', 10);
-    const quotePath = grid.dataset.quotePath || '/request-a-quote/';
+    const quotePath = grid.dataset.quotePath || 'request-a-quote/index.html';
+    const imgBase = grid.dataset.imgBase || 'assets/images/';
 
     const render = (sub = 'all') => {
       let items = (window.MAGER_PRODUCTS || []).filter(p => {
@@ -28,10 +29,9 @@ document.addEventListener('DOMContentLoaded', () => {
         <article class="product-card" data-sub="${p.subcategory}">
           <div class="product-thumb">
             <span class="product-badge">${p.badge}</span>
-            <img src="${p.imgHigh}"
+            <img src="${imgBase}${p.img}"
                  alt="${p.title} - Mager Packaging"
-                 loading="lazy"
-                 onerror="if(this.src!=='${p.imgFallback}'){this.src='${p.imgFallback}';}">
+                 loading="lazy">
           </div>
           <div class="product-info">
             <div class="product-meta">
