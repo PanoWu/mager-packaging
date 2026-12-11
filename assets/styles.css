@@ -399,16 +399,42 @@ a {
 
 .carousel-slide {
   min-width: 100%;
-  display: block;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
   position: relative;
-  background: #FFFFFF;
+  color: var(--white);
+  background-color: #16181C;
+  background-size: cover;
+  background-position: center right;
+  padding: 64px 0 76px;
 }
 
-.carousel-slide img {
-  width: 100%;
-  height: auto;
-  display: block;
-  object-fit: cover;
+.carousel-slide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 18, 22, 0.86) 0%, rgba(15, 18, 22, 0.62) 44%, rgba(15, 18, 22, 0.12) 78%, rgba(15, 18, 22, 0.04) 100%);
+  z-index: 1;
+}
+
+.carousel-content {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+}
+
+.carousel-sub {
+  font-size: 1.02rem;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 26px;
+  line-height: 1.6;
+}
+
+.carousel-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .carousel-slide-inner {
