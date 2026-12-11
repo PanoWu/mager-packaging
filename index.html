@@ -174,18 +174,31 @@
       </div>
     </section>
 
-    <!-- ================= PART 2: SELECT CATALOGUE (7 MAJOR CATEGORIES -> CLICK VIEW MORE TO SUB-CATALOG) ================= -->
+    <!-- ================= PART 2: SELECT CATALOGUE (EACH CATEGORY: MAIN BANNER WITH VIEW MORE + 2 ROWS OF 4 PRODUCTS) ================= -->
     <section class="section-white" id="products-showcase">
       <div class="container">
         <div class="sec-head">
           <h2>SELECT CATALOGUE</h2>
-          <p class="sec-sub">WENZHOU MAGER PACKAGING · CLICK VIEW MORE TO EXPLORE EACH CATEGORY</p>
+          <p class="sec-sub">WENZHOU MAGER PACKAGING · 7 CORE CATEGORIES · 102 CUSTOM STYLES</p>
           <div class="tri-divider"><span></span></div>
         </div>
-        <div class="catalogue-grid" id="select-catalogue-grid" data-img-base="assets/images/" data-products-url="products/index.html"></div>
-        <div style="text-align:center;margin-top:32px;">
-          <a class="btn btn-outline-dark" href="products/index.html">Browse All 102 Products Across 7 Categories →</a>
+
+        <!-- Quick Category Anchor Pills -->
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:36px;">
+          <a class="btn btn-orange btn-sm" href="#cat-kraft-paper-bags">Kraft Paper Bags (Main)</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-gift-boxes">Luxury Gift Boxes</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-cosmetic-boxes">Cosmetic &amp; Daily Boxes</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-paper-boxes">Paper Packaging Boxes</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-food-boxes">Food Outer Boxes</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-white-card-paper-bags">White Card Paper Bags</a>
+          <a class="btn btn-outline-dark btn-sm" href="#cat-shopping-bags">Shopping Bags</a>
         </div>
+
+        <!-- All 7 Category Blocks: Main Split Banner (with View More) + 2 Rows (8 Products) -->
+        <div id="all-categories-showcase"
+             data-img-base="assets/images/"
+             data-quote-path="request-a-quote/index.html"
+             data-products-url="products/index.html"></div>
       </div>
     </section>
 

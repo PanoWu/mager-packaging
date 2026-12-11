@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <p>${cat.tagline}</p>
               <div>
                 <a class="btn ${btnClass} btn-sm" href="${productsUrl}?category=${cat.slug}">
-                  CLICK VIEW ALL (${cat.count}) <span class="btn-arrow-circle">→</span>
+                  View More <span class="btn-arrow-circle">→</span>
                 </a>
               </div>
             </div>
@@ -143,11 +143,6 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="x-product-grid">
             ${gridItems.map(p => buildXCard(p, imgBase, quotePath)).join('')}
-          </div>
-          <div class="cat-block-foot">
-            <a class="btn btn-outline-dark btn-sm" href="${productsUrl}?category=${cat.slug}">
-              View All ${cat.count} ${cat.shortName} →
-            </a>
           </div>
         </div>
       `;
