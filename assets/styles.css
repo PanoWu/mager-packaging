@@ -399,13 +399,16 @@ a {
 
 .carousel-slide {
   min-width: 100%;
-  min-height: 490px;
-  display: flex;
-  align-items: center;
+  display: block;
   position: relative;
-  color: var(--white);
-  background: linear-gradient(115deg, #191C21 0%, #2B3038 55%, #1E2228 100%);
-  padding: 56px 0 68px;
+  background: #FFFFFF;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
 .carousel-slide-inner {
