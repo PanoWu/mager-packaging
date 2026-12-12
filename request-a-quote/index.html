@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="../assets/styles.css?v=20261212b">
 </head>
 <body>
   <div class="supplier-strip">
@@ -59,10 +59,12 @@
     <section class="quote-section">
       <div class="container quote-grid">
         <div class="quote-card">
+          <div id="selected-product-preview" class="selected-product-card" data-img-base="../assets/images/"></div>
           <form id="mager-quote-form" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="bba1e86d-350e-46e1-bf6a-c5777f8a2057">
             <input type="hidden" name="subject" value="New Custom Packaging RFQ - Mager Packaging">
             <input type="hidden" name="from_name" value="Mager Packaging Website">
+            <input type="hidden" id="quote-model-hidden" name="selected_model" value="">
             <input type="checkbox" name="botcheck" style="display:none;">
             <div class="form-grid">
               <div class="form-group">
@@ -157,6 +159,7 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/main.js"></script>
+  <script src="../assets/catalog.js?v=20261212b"></script>
+  <script src="../assets/main.js?v=20261212b"></script>
 </body>
 </html>

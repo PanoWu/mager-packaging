@@ -253,6 +253,35 @@ document.addEventListener('DOMContentLoaded', () => {
     const product = params.get('product');
     const detailsField = quoteForm.querySelector('#quote-details');
     const typeField = quoteForm.querySelector('#quote-type');
+    const modelInput = quoteForm.querySelector('#quote-model-hidden');
+    const previewBox = document.getElementById('selected-product-preview');
+
+    // Show selected product thumbnail & specs on Request a Quote page
+    if (model && previewBox && window.MAGER_PRODUCTS) {
+      const matched = window.MAGER_PRODUCTS.find(p => p.id === model);
+      if (matched) {
+        const imgBase = previewBox.dataset.imgBase || '../assets/images/';
+        previewBox.innerHTML = `
+          <div class="selected-product-thumb">
+            <img src="${imgBase}${matched.img}" alt="${matched.title}">
+          </div>
+          <div class="selected-product-info">
+            <span class="selected-product-label">Selected Product for Inquiry</span>
+            <h3>${matched.title}</h3>
+            <div class="selected-product-meta">
+              <span>Model: <strong>${matched.id}</strong></span>
+              <span>Ref. Price: <strong>${matched.price}</strong></span>
+              <span>MOQ: <strong>${matched.moq}</strong></span>
+            </div>
+          </div>
+        `;
+        previewBox.classList.add('visible');
+      }
+    }
+
+    if (model && modelInput) {
+      modelInput.value = model;
+    }
     if (model && detailsField) {
       detailsField.value = `Interested in Model ${model}: ${product || ''}\nPlease quote based on the specifications above.`;
     }
