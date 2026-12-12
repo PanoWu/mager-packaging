@@ -62,8 +62,8 @@ window.MAGER_CATEGORIES = [
     "tagline": "100% recyclable brown & white kraft paper bags with twisted or flat handles — our flagship eco-friendly paper bag line.",
     "seoTitle": "Custom Kraft Paper Bags Wholesale | Main Factory Specialty – Mager Packaging",
     "seoDesc": "Flagship manufacturer of custom printed brown and white kraft paper bags with twisted and flat handles. FSC recyclable & factory direct pricing.",
-    "cover": "products/yHRZSjnlGKki.webp",
-    "count": 10
+    "cover": "products/OPYsyJUaEKbR.webp",
+    "count": 9
   },
   {
     "slug": "white-card-paper-bags",
@@ -605,14 +605,6 @@ window.MAGER_PRODUCTS = [
     "price": "$0.39 – $0.45",
     "moq": "1,000 pcs",
     "img": "products/KgNjZVSnyukU.webp"
-  },
-  {
-    "id": "MG-KB01",
-    "category": "kraft-paper-bags",
-    "title": "Luxury Kraft Paper Bag with Twisted Handles & Hot Foil Stamping",
-    "price": "$0.068 – $0.12",
-    "moq": "5,000 pcs",
-    "img": "products/yHRZSjnlGKki.webp"
   },
   {
     "id": "MG-KB02",
