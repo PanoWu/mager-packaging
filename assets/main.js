@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // Web3Forms Inquiry Submission (sends to wuliankun@gmail.com)
+  // Web3Forms Inquiry Submission
   const quoteForm = document.getElementById('mager-quote-form');
   if (quoteForm) {
     const params = new URLSearchParams(window.location.search);
@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', () => {
           } else {
             notice.style.background = '#FDF2F2';
             notice.style.color = '#9B1C1C';
-            notice.innerHTML = '<strong>Submission failed.</strong> Please try again or email us directly at <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a>.';
+            notice.innerHTML = '<strong>Submission failed.</strong> Please try again or email us directly at <a href="mailto:hanna@magerpack.com" style="text-decoration:underline;">hanna@magerpack.com</a>.';
           }
         }
       } catch (err) {
@@ -334,7 +334,7 @@ document.addEventListener('DOMContentLoaded', () => {
           notice.style.display = 'block';
           notice.style.background = '#FDF2F2';
           notice.style.color = '#9B1C1C';
-          notice.innerHTML = '<strong>Network error.</strong> Please email us directly at <a href="mailto:wuliankun@gmail.com" style="text-decoration:underline;">wuliankun@gmail.com</a>.';
+          notice.innerHTML = '<strong>Network error.</strong> Please email us directly at <a href="mailto:hanna@magerpack.com" style="text-decoration:underline;">hanna@magerpack.com</a>.';
         }
       } finally {
         if (submitBtn) {
