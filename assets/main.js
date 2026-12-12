@@ -117,10 +117,23 @@ document.addEventListener('DOMContentLoaded', () => {
       .map(slug => window.MAGER_CATEGORIES.find(c => c.slug === slug))
       .filter(Boolean);
 
+    const categoryBanners = {
+      'kraft-paper-bags': 'categories/kraft-paper-bags.jpg',
+      'gift-boxes': 'categories/gift-boxes.jpg',
+      'cosmetic-boxes': 'categories/cosmetic-boxes.jpg',
+      'paper-boxes': 'categories/paper-boxes.jpg',
+      'white-card-paper-bags': 'categories/white-card-paper-bags.jpg',
+      'shopping-bags': 'categories/shopping-bags.jpg'
+    };
+
     catShowcaseRoot.innerHTML = orderedCats.map((cat, idx) => {
       const catProducts = window.MAGER_PRODUCTS.filter(p => p.category === cat.slug);
-      const bannerImgs = catProducts.slice(0, 2);
       const gridItems = catProducts.slice(0, 8);
+      const customBanner = categoryBanners[cat.slug];
+      const fallbackPair = catProducts.length >= 10 ? catProducts.slice(-2) : catProducts.slice(0, 2);
+      const mediaHtml = customBanner
+        ? `<div class="split-media single-banner"><img src="${imgBase}${customBanner}" alt="${cat.name} Lifestyle Showcase" loading="lazy"></div>`
+        : `<div class="split-media">${fallbackPair.map(p => `<img src="${imgBase}${p.img}" alt="${p.title}" loading="lazy">`).join('')}</div>`;
       const theme = idx % 2 === 0 ? 'theme-dark' : 'theme-orange';
       const btnClass = idx % 2 === 0 ? 'btn-orange' : 'btn-dark';
 
@@ -137,9 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </a>
               </div>
             </div>
-            <div class="split-media">
-              ${bannerImgs.map(p => `<img src="${imgBase}${p.img}" alt="${p.title}" loading="lazy">`).join('')}
-            </div>
+            ${mediaHtml}
           </div>
           <div class="x-product-grid">
             ${gridItems.map(p => buildXCard(p, imgBase, quotePath)).join('')}
