@@ -538,59 +538,170 @@ a {
   border-radius: 999px;
 }
 
-/* XMBMX Exact Company & Equipment Visual Blocks */
-.xmbmx-about-row {
+/* Modern Native Company Profile & Equipment Showcase */
+.mager-about-card {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: 1.08fr 0.92fr;
   background: var(--white);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
 
-.xmbmx-video-box {
+.mager-about-media {
   position: relative;
-  min-height: 360px;
-  background: #141619;
+  min-height: 380px;
+  background: #1B1E23;
   overflow: hidden;
 }
 
-.xmbmx-video-box img {
+.mager-about-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.xmbmx-about-text {
-  padding: 32px 30px;
+.mager-about-pill {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  background: rgba(20, 22, 25, 0.84);
+  backdrop-filter: blur(8px);
+  color: var(--white);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-left: 3px solid var(--orange);
+}
+
+.mager-about-body {
+  padding: 36px 34px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: var(--white);
 }
 
-.xmbmx-about-text p {
-  font-size: 0.9rem;
+.mager-about-body h3 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: var(--black);
+  margin: 0 0 12px;
+  line-height: 1.3;
+}
+
+.mager-about-body p {
+  font-size: 0.92rem;
   color: #4B5563;
   margin: 0 0 12px;
-  line-height: 1.65;
+  line-height: 1.68;
 }
 
-.xmbmx-ref-banner {
-  width: 100%;
-  border-radius: 10px;
-  overflow: hidden;
-  margin-bottom: 24px;
+.mager-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.mager-kpi-box {
   background: var(--white);
   border: 1px solid var(--border);
+  border-top: 3px solid var(--orange);
+  border-radius: 10px;
+  padding: 20px 18px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
 }
 
-.xmbmx-ref-banner img {
-  width: 100%;
-  height: auto;
+.mager-kpi-box strong {
   display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.mager-kpi-box span {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.equip-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.equip-photo-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.equip-photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.equip-photo-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1B1E23;
+}
+
+.equip-photo-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.equip-photo-card:hover .equip-photo-thumb img {
+  transform: scale(1.05);
+}
+
+.equip-photo-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(20, 22, 25, 0.78);
+  backdrop-filter: blur(6px);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.equip-photo-body {
+  padding: 18px 20px 20px;
+  flex: 1;
+}
+
+.equip-photo-body h4 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--black);
+  margin: 0 0 6px;
+}
+
+.equip-photo-body p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.55;
 }
 
 /* ================= PART 2: ALL PRODUCT SHOWCASES TOGETHER ================= */
@@ -1363,7 +1474,7 @@ a {
 /* Responsive */
 @media (max-width: 1024px) {
   .carousel-slide-inner,
-  .xmbmx-about-row,
+  .mager-about-card,
   .split-banner,
   .about-split,
   .quote-grid,
@@ -1373,12 +1484,14 @@ a {
   }
   .catalogue-grid,
   .x-product-grid,
+  .mager-kpi-strip,
   .hatched-stats,
   .partners-row,
   .cert-gallery,
   .cert-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .equip-photo-grid,
   .equip-grid,
   .product-grid-3 {
     grid-template-columns: repeat(2, 1fr);
@@ -1433,6 +1546,8 @@ a {
   .catalogue-grid,
   .x-product-grid,
   .product-grid-3,
+  .mager-kpi-strip,
+  .equip-photo-grid,
   .hatched-stats,
   .equip-grid,
   .partners-row,
